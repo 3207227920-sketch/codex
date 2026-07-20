@@ -1,0 +1,571 @@
+[
+  {
+    "id": 1,
+    "title": "哪吒之魔童降世3",
+    "titleEn": "Ne Zha 3",
+    "rating": 9.1,
+    "genre": [
+      "动画",
+      "奇幻",
+      "冒险"
+    ],
+    "director": "饺子",
+    "actors": [
+      "吕艳婷",
+      "囧森瑟夫",
+      "瀚墨"
+    ],
+    "releaseDate": "2026-07-17",
+    "duration": "148min",
+    "isNowPlaying": true,
+    "boxOffice": "28.50亿",
+    "trending": 10,
+    "wantCount": 0
+  },
+  {
+    "id": 2,
+    "title": "封神第三部",
+    "titleEn": "Creation of the Gods III",
+    "rating": 8.7,
+    "genre": [
+      "战争",
+      "奇幻",
+      "动作"
+    ],
+    "director": "乌尔善",
+    "actors": [
+      "黄渤",
+      "费翔",
+      "李雪健",
+      "夏雨"
+    ],
+    "releaseDate": "2026-07-10",
+    "duration": "175min",
+    "isNowPlaying": true,
+    "boxOffice": "22.30亿",
+    "trending": 9,
+    "wantCount": 0
+  },
+  {
+    "id": 3,
+    "title": "流浪地球4",
+    "titleEn": "The Wandering Earth 4",
+    "rating": 8.9,
+    "genre": [
+      "科幻",
+      "冒险",
+      "灾难"
+    ],
+    "director": "郭帆",
+    "actors": [
+      "吴京",
+      "刘德华",
+      "李雪健"
+    ],
+    "releaseDate": "2026-07-01",
+    "duration": "168min",
+    "isNowPlaying": true,
+    "boxOffice": "35.80亿",
+    "trending": 8,
+    "wantCount": 0
+  },
+  {
+    "id": 4,
+    "title": "战狼3",
+    "titleEn": "Wolf Warrior 3",
+    "rating": 8.5,
+    "genre": [
+      "动作",
+      "战争"
+    ],
+    "director": "吴京",
+    "actors": [
+      "吴京",
+      "段奕宏",
+      "张译"
+    ],
+    "releaseDate": "2026-07-24",
+    "duration": "142min",
+    "isNowPlaying": true,
+    "boxOffice": "8.50亿",
+    "trending": 7,
+    "wantCount": 0
+  },
+  {
+    "id": 5,
+    "title": "疯狂赛车2",
+    "titleEn": "Crazy Racer 2",
+    "rating": 8.2,
+    "genre": [
+      "喜剧",
+      "动作",
+      "运动"
+    ],
+    "director": "宁浩",
+    "actors": [
+      "黄渤",
+      "沈腾",
+      "徐峥"
+    ],
+    "releaseDate": "2026-07-18",
+    "duration": "128min",
+    "isNowPlaying": true,
+    "boxOffice": "8.60亿",
+    "trending": 6,
+    "wantCount": 0
+  },
+  {
+    "id": 6,
+    "title": "侏罗纪纪元",
+    "titleEn": "Jurassic Epoch",
+    "rating": 8.4,
+    "genre": [
+      "科幻",
+      "冒险",
+      "动作"
+    ],
+    "director": "加雷斯·爱德华兹",
+    "actors": [
+      "克里斯·帕拉特",
+      "布莱丝·达拉斯·霍华德"
+    ],
+    "releaseDate": "2026-07-03",
+    "duration": "155min",
+    "isNowPlaying": true,
+    "boxOffice": "18.50亿",
+    "trending": 5,
+    "wantCount": 0
+  },
+  {
+    "id": 7,
+    "title": "星际穿越2",
+    "titleEn": "Interstellar 2",
+    "rating": 8.8,
+    "genre": [
+      "科幻",
+      "剧情"
+    ],
+    "director": "克里斯托弗·诺兰",
+    "actors": [
+      "马修·麦康纳",
+      "杰西卡·查斯坦"
+    ],
+    "releaseDate": "2026-07-10",
+    "duration": "172min",
+    "isNowPlaying": true,
+    "boxOffice": "15.20亿",
+    "trending": 4,
+    "wantCount": 0
+  },
+  {
+    "id": 8,
+    "title": "热烈3",
+    "titleEn": "One and Only 3",
+    "rating": 8.0,
+    "genre": [
+      "剧情",
+      "喜剧",
+      "运动"
+    ],
+    "director": "大鹏",
+    "actors": [
+      "王一博",
+      "黄渤"
+    ],
+    "releaseDate": "2026-07-25",
+    "duration": "132min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 9,
+    "title": "深海2：星海",
+    "titleEn": "Deep Sea: Star Ocean",
+    "rating": 0,
+    "genre": [
+      "动画",
+      "奇幻",
+      "科幻"
+    ],
+    "director": "田晓鹏",
+    "actors": [
+      "苏鑫",
+      "王亭文"
+    ],
+    "releaseDate": "2026-08-07",
+    "duration": "125min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 10,
+    "title": "唐人街探案4",
+    "titleEn": "Detective Chinatown 4",
+    "rating": 0,
+    "genre": [
+      "喜剧",
+      "悬疑",
+      "动作"
+    ],
+    "director": "陈思诚",
+    "actors": [
+      "王宝强",
+      "刘昊然",
+      "妻夫木聪"
+    ],
+    "releaseDate": "2026-08-14",
+    "duration": "140min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 11,
+    "title": "人生大事3",
+    "titleEn": "Lighting Up the Stars 3",
+    "rating": 0,
+    "genre": [
+      "剧情",
+      "家庭"
+    ],
+    "director": "刘江江",
+    "actors": [
+      "朱一龙",
+      "杨恩又"
+    ],
+    "releaseDate": "2026-08-28",
+    "duration": "138min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 12,
+    "title": "长安三万里2",
+    "titleEn": "Chang An 2",
+    "rating": 0,
+    "genre": [
+      "动画",
+      "历史",
+      "剧情"
+    ],
+    "director": "谢君伟",
+    "actors": [
+      "杨天翔",
+      "凌振赫"
+    ],
+    "releaseDate": "2026-09-30",
+    "duration": "150min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 13,
+    "title": "流浪地球前传",
+    "titleEn": "The Wandering Earth: Origins",
+    "rating": 0,
+    "genre": [
+      "科幻",
+      "剧情"
+    ],
+    "director": "郭帆",
+    "actors": [
+      "吴京",
+      "刘德华",
+      "张子枫"
+    ],
+    "releaseDate": "2026-10-01",
+    "duration": "165min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 14,
+    "title": "功夫熊猫4",
+    "titleEn": "Kung Fu Panda 4",
+    "rating": 0,
+    "genre": [
+      "动画",
+      "喜剧",
+      "动作"
+    ],
+    "director": "迈克·米切尔",
+    "actors": [
+      "杰克·布莱克"
+    ],
+    "releaseDate": "2026-08-21",
+    "duration": "118min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 15,
+    "title": "独行月球3",
+    "titleEn": "Moon Man 3",
+    "rating": 0,
+    "genre": [
+      "喜剧",
+      "科幻"
+    ],
+    "director": "张吃鱼",
+    "actors": [
+      "沈腾",
+      "马丽"
+    ],
+    "releaseDate": "2026-09-15",
+    "duration": "135min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 16,
+    "title": "白蛇3：缘起",
+    "titleEn": "White Snake 3",
+    "rating": 0,
+    "genre": [
+      "动画",
+      "奇幻",
+      "爱情"
+    ],
+    "director": "黄家康",
+    "actors": [
+      "张喆",
+      "杨天翔"
+    ],
+    "releaseDate": "2026-10-15",
+    "duration": "130min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 17,
+    "title": "刺杀小说家2",
+    "titleEn": "A Writer's Odyssey 2",
+    "rating": 0,
+    "genre": [
+      "奇幻",
+      "动作",
+      "悬疑"
+    ],
+    "director": "路阳",
+    "actors": [
+      "雷佳音",
+      "杨幂"
+    ],
+    "releaseDate": "2026-11-01",
+    "duration": "145min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 18,
+    "title": "红海行动2",
+    "titleEn": "Operation Red Sea 2",
+    "rating": 0,
+    "genre": [
+      "动作",
+      "战争"
+    ],
+    "director": "林超贤",
+    "actors": [
+      "黄轩",
+      "杜江"
+    ],
+    "releaseDate": "2026-09-30",
+    "duration": "150min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 19,
+    "title": "我的姐姐2",
+    "titleEn": "Sister 2",
+    "rating": 0,
+    "genre": [
+      "剧情",
+      "家庭"
+    ],
+    "director": "殷若昕",
+    "actors": [
+      "张子枫",
+      "肖央"
+    ],
+    "releaseDate": "2026-09-10",
+    "duration": "130min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 20,
+    "title": "大鱼海棠2",
+    "titleEn": "Big Fish 2",
+    "rating": 0,
+    "genre": [
+      "动画",
+      "奇幻"
+    ],
+    "director": "梁旋",
+    "actors": [
+      "季冠霖",
+      "苏尚卿"
+    ],
+    "releaseDate": "2026-12-25",
+    "duration": "128min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 21,
+    "title": "怒火重案2",
+    "titleEn": "Raging Fire 2",
+    "rating": 0,
+    "genre": [
+      "动作",
+      "犯罪"
+    ],
+    "director": "陈木胜",
+    "actors": [
+      "甄子丹",
+      "谢霆锋"
+    ],
+    "releaseDate": "2026-09-25",
+    "duration": "140min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 22,
+    "title": "盗墓笔记4",
+    "titleEn": "The Lost Tomb 4",
+    "rating": 0,
+    "genre": [
+      "冒险",
+      "悬疑",
+      "奇幻"
+    ],
+    "director": "李仁港",
+    "actors": [
+      "朱一龙",
+      "黄俊捷"
+    ],
+    "releaseDate": "2026-11-15",
+    "duration": "148min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 23,
+    "title": "飞驰人生3",
+    "titleEn": "Pegasus 3",
+    "rating": 0,
+    "genre": [
+      "喜剧",
+      "运动"
+    ],
+    "director": "韩寒",
+    "actors": [
+      "沈腾",
+      "尹正"
+    ],
+    "releaseDate": "2026-10-10",
+    "duration": "132min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 24,
+    "title": "鬼吹灯：昆仑神宫",
+    "titleEn": "Kunlun Temple",
+    "rating": 0,
+    "genre": [
+      "冒险",
+      "悬疑",
+      "奇幻"
+    ],
+    "director": "非行",
+    "actors": [
+      "张涵予",
+      "姜武"
+    ],
+    "releaseDate": "2026-11-20",
+    "duration": "155min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 25,
+    "title": "毒液3",
+    "titleEn": "Venom 3",
+    "rating": 0,
+    "genre": [
+      "科幻",
+      "动作",
+      "恐怖"
+    ],
+    "director": "凯莉·马塞尔",
+    "actors": [
+      "汤姆·哈迪",
+      "切瓦特·埃加福特"
+    ],
+    "releaseDate": "2026-10-25",
+    "duration": "120min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  },
+  {
+    "id": 26,
+    "title": "阿凡达4",
+    "titleEn": "Avatar 4",
+    "rating": 0,
+    "genre": [
+      "科幻",
+      "冒险",
+      "动作"
+    ],
+    "director": "詹姆斯·卡梅隆",
+    "actors": [
+      "萨姆·沃辛顿",
+      "佐伊·索尔达娜"
+    ],
+    "releaseDate": "2027-01-10",
+    "duration": "175min",
+    "isNowPlaying": false,
+    "boxOffice": "",
+    "trending": 0,
+    "wantCount": 0
+  }
+]
